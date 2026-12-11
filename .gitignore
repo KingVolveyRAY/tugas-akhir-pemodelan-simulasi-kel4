@@ -1,0 +1,12 @@
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+~$*.docx
+~$*.xlsx
+TUGAS AKHIR PERKULIAHAN SIMULASI DAN PEMODELAN ganjil 2026.docx
+Logo Uin Jakarta Png.png

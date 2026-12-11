@@ -1,0 +1,26 @@
+time,event,student_id,category,queue_len
+1.2838,ARRIVAL,1,Layanan Cepat,1
+1.2838,START_LOKET_1,1,Layanan Cepat,0
+5.0669,DEPART_LOKET_1,1,Layanan Cepat,0
+5.0752,ARRIVAL,2,Layanan Cepat,1
+5.0752,START_LOKET_2,2,Layanan Cepat,0
+8.5657,DEPART_LOKET_2,2,Layanan Cepat,0
+10.9735,ARRIVAL,3,Layanan Kompleks,1
+10.9735,START_LOKET_1,3,Layanan Kompleks,0
+17.9409,ARRIVAL,4,Layanan Cepat,1
+17.9409,START_LOKET_2,4,Layanan Cepat,0
+20.3078,DEPART_LOKET_1,3,Layanan Kompleks,0
+20.7821,DEPART_LOKET_2,4,Layanan Cepat,0
+24.9568,ARRIVAL,5,Layanan Cepat,1
+24.9568,START_LOKET_1,5,Layanan Cepat,0
+25.0628,ARRIVAL,6,Layanan Cepat,1
+25.0628,START_LOKET_2,6,Layanan Cepat,0
+25.762,ARRIVAL,7,Layanan Kompleks,1
+27.8963,DEPART_LOKET_2,6,Layanan Cepat,1
+27.8963,START_LOKET_2,7,Layanan Kompleks,0
+28.3044,ARRIVAL,8,Layanan Cepat,1
+28.3888,DEPART_LOKET_1,5,Layanan Cepat,1
+28.3888,START_LOKET_1,8,Layanan Cepat,0
+29.1159,ARRIVAL,9,Layanan Cepat,1
+30.1471,DEPART_LOKET_1,8,Layanan Cepat,1
+30.1471,START_LOKET_1,9,Layanan Cepat,0

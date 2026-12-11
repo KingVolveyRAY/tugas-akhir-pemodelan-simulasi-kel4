@@ -1,0 +1,201 @@
+id_observasi,tanggal,hari,sesi_jam_sibuk,waktu_kedatangan,menit_kedatangan_sesi,waktu_antar_kedatangan_menit,kategori_layanan,jenis_layanan,loket_layanan,waktu_mulai_layanan,durasi_layanan_menit,waktu_selesai_layanan,waktu_tunggu_menit,waktu_dalam_sistem_menit,panjang_antrean_saat_datang
+OBS-001,2026-10-12,Senin,09:00-12:00 WIB,09:04:19,4.32,4.32,Layanan Cepat,Pengambilan/Cap Berkas Akademik,Loket 1,09:04:19,2.55,09:06:52,0.0,2.55,0
+OBS-002,2026-10-12,Senin,09:00-12:00 WIB,09:06:14,6.24,1.92,Layanan Kompleks,Verifikasi Berkas Skripsi/Yudisium,Loket 2,09:06:14,12.7,09:18:56,0.0,12.7,0
+OBS-003,2026-10-12,Senin,09:00-12:00 WIB,09:06:31,6.52,0.28,Layanan Kompleks,Revisi & Kendala Pengisian KRS,Loket 1,09:06:52,9.33,09:16:12,0.35,9.68,0
+OBS-004,2026-10-12,Senin,09:00-12:00 WIB,09:07:46,7.77,1.25,Layanan Cepat,Pengambilan/Cap Berkas Akademik,Loket 1,09:16:12,1.82,09:18:01,8.43,10.25,0
+OBS-005,2026-10-12,Senin,09:00-12:00 WIB,09:10:48,10.8,3.03,Layanan Cepat,Surat Keterangan Aktif Kuliah,Loket 1,09:18:01,1.83,09:19:51,7.22,9.05,1
+OBS-006,2026-10-12,Senin,09:00-12:00 WIB,09:11:33,11.55,0.75,Layanan Cepat,Pengambilan/Cap Berkas Akademik,Loket 2,09:18:56,2.63,09:21:34,7.39,10.02,2
+OBS-007,2026-10-12,Senin,09:00-12:00 WIB,09:13:39,13.65,2.1,Layanan Cepat,Pengambilan/Cap Berkas Akademik,Loket 1,09:19:51,1.37,09:21:13,6.2,7.57,3
+OBS-008,2026-10-12,Senin,09:00-12:00 WIB,09:14:03,14.05,0.4,Layanan Kompleks,Revisi & Kendala Pengisian KRS,Loket 1,09:21:13,7.13,09:28:21,7.17,14.3,4
+OBS-009,2026-10-12,Senin,09:00-12:00 WIB,09:14:28,14.47,0.42,Layanan Kompleks,Konversi Nilai & Pengajuan Cuti,Loket 2,09:21:34,3.28,09:24:51,7.1,10.38,5
+OBS-010,2026-10-12,Senin,09:00-12:00 WIB,09:16:29,16.49,2.02,Layanan Cepat,Surat Keterangan Aktif Kuliah,Loket 2,09:24:51,3.2,09:28:03,8.36,11.56,5
+OBS-011,2026-10-12,Senin,09:00-12:00 WIB,09:17:50,17.84,1.35,Layanan Cepat,Surat Keterangan Aktif Kuliah,Loket 2,09:28:03,2.75,09:30:48,10.21,12.96,6
+OBS-012,2026-10-12,Senin,09:00-12:00 WIB,09:18:55,18.92,1.08,Layanan Kompleks,Verifikasi Berkas Skripsi/Yudisium,Loket 1,09:28:21,3.17,09:31:31,9.43,12.6,6
+OBS-013,2026-10-12,Senin,09:00-12:00 WIB,09:21:55,21.92,3.0,Layanan Cepat,Legalisir Transkrip/Ijazah,Loket 2,09:30:48,2.4,09:33:12,8.88,11.28,3
+OBS-014,2026-10-12,Senin,09:00-12:00 WIB,09:24:23,24.39,2.47,Layanan Cepat,Pengambilan/Cap Berkas Akademik,Loket 1,09:31:31,1.2,09:32:43,7.13,8.33,4
+OBS-015,2026-10-12,Senin,09:00-12:00 WIB,09:26:05,26.09,1.7,Layanan Kompleks,Verifikasi Berkas Skripsi/Yudisium,Loket 1,09:32:43,3.28,09:36:00,6.63,9.91,4
+OBS-016,2026-10-12,Senin,09:00-12:00 WIB,09:27:01,27.02,0.93,Layanan Kompleks,Revisi & Kendala Pengisian KRS,Loket 2,09:33:12,6.58,09:39:47,6.18,12.76,5
+OBS-017,2026-10-12,Senin,09:00-12:00 WIB,09:29:11,29.19,2.17,Layanan Cepat,Pengambilan/Cap Berkas Akademik,Loket 1,09:36:00,3.98,09:39:59,6.81,10.79,4
+OBS-018,2026-10-12,Senin,09:00-12:00 WIB,09:38:14,38.24,9.05,Layanan Kompleks,Verifikasi Berkas Skripsi/Yudisium,Loket 2,09:39:47,4.25,09:44:02,1.54,5.79,0
+OBS-019,2026-10-12,Senin,09:00-12:00 WIB,09:39:37,39.62,1.38,Layanan Kompleks,Verifikasi Berkas Skripsi/Yudisium,Loket 1,09:39:59,3.8,09:43:47,0.36,4.16,1
+OBS-020,2026-10-12,Senin,09:00-12:00 WIB,09:40:29,40.49,0.87,Layanan Kompleks,Revisi & Kendala Pengisian KRS,Loket 1,09:43:47,4.45,09:48:14,3.29,7.74,0
+OBS-021,2026-10-12,Senin,09:00-12:00 WIB,09:43:37,43.62,3.13,Layanan Kompleks,Revisi & Kendala Pengisian KRS,Loket 2,09:44:02,7.9,09:51:56,0.41,8.31,1
+OBS-022,2026-10-12,Senin,09:00-12:00 WIB,09:44:14,44.24,0.62,Layanan Cepat,Surat Keterangan Aktif Kuliah,Loket 1,09:48:14,2.9,09:51:08,3.99,6.89,0
+OBS-023,2026-10-12,Senin,09:00-12:00 WIB,09:45:07,45.12,0.88,Layanan Cepat,Legalisir Transkrip/Ijazah,Loket 1,09:51:08,1.95,09:53:05,6.01,7.96,1
+OBS-024,2026-10-12,Senin,09:00-12:00 WIB,09:46:53,46.89,1.77,Layanan Cepat,Surat Keterangan Aktif Kuliah,Loket 2,09:51:56,3.5,09:55:26,5.04,8.54,2
+OBS-025,2026-10-12,Senin,09:00-12:00 WIB,09:54:04,54.06,7.17,Layanan Kompleks,Verifikasi Berkas Skripsi/Yudisium,Loket 1,09:54:04,6.07,10:00:08,0.0,6.07,0
+OBS-026,2026-10-12,Senin,09:00-12:00 WIB,09:56:49,56.81,2.75,Layanan Cepat,Surat Keterangan Aktif Kuliah,Loket 2,09:56:49,2.62,09:59:26,0.0,2.62,0
+OBS-027,2026-10-12,Senin,09:00-12:00 WIB,09:59:01,59.01,2.2,Layanan Cepat,Legalisir Transkrip/Ijazah,Loket 2,09:59:26,1.45,10:00:53,0.42,1.87,0
+OBS-028,2026-10-12,Senin,09:00-12:00 WIB,09:59:02,59.04,0.03,Layanan Kompleks,Revisi & Kendala Pengisian KRS,Loket 1,10:00:08,3.95,10:04:05,1.09,5.04,1
+OBS-029,2026-10-12,Senin,09:00-12:00 WIB,10:01:34,61.57,2.53,Layanan Cepat,Surat Keterangan Aktif Kuliah,Loket 2,10:01:34,5.03,10:06:36,0.0,5.03,0
+OBS-030,2026-10-12,Senin,09:00-12:00 WIB,10:03:38,63.64,2.07,Layanan Kompleks,Revisi & Kendala Pengisian KRS,Loket 1,10:04:05,4.18,10:08:16,0.44,4.62,0
+OBS-031,2026-10-12,Senin,09:00-12:00 WIB,10:04:17,64.29,0.65,Layanan Kompleks,Verifikasi Berkas Skripsi/Yudisium,Loket 2,10:06:36,3.78,10:10:23,2.31,6.09,0
+OBS-032,2026-10-12,Senin,09:00-12:00 WIB,10:07:35,67.59,3.3,Layanan Kompleks,Verifikasi Berkas Skripsi/Yudisium,Loket 1,10:08:16,7.83,10:16:05,0.67,8.5,0
+OBS-033,2026-10-12,Senin,09:00-12:00 WIB,10:15:13,75.22,7.63,Layanan Kompleks,Revisi & Kendala Pengisian KRS,Loket 2,10:15:13,4.75,10:19:58,0.0,4.75,0
+OBS-034,2026-10-12,Senin,09:00-12:00 WIB,10:16:35,76.59,1.37,Layanan Cepat,Surat Keterangan Aktif Kuliah,Loket 1,10:16:35,3.92,10:20:31,0.0,3.92,0
+OBS-035,2026-10-12,Senin,09:00-12:00 WIB,10:18:25,78.42,1.83,Layanan Cepat,Surat Keterangan Aktif Kuliah,Loket 2,10:19:58,3.05,10:23:01,1.55,4.6,0
+OBS-036,2026-10-12,Senin,09:00-12:00 WIB,10:23:06,83.1,4.68,Layanan Cepat,Pengambilan/Cap Berkas Akademik,Loket 1,10:23:06,2.82,10:25:55,0.0,2.82,0
+OBS-037,2026-10-12,Senin,09:00-12:00 WIB,10:26:10,86.17,3.07,Layanan Cepat,Surat Keterangan Aktif Kuliah,Loket 2,10:26:10,2.67,10:28:50,0.0,2.67,0
+OBS-038,2026-10-12,Senin,09:00-12:00 WIB,10:29:30,89.5,3.33,Layanan Cepat,Legalisir Transkrip/Ijazah,Loket 1,10:29:30,2.5,10:32:00,0.0,2.5,0
+OBS-039,2026-10-12,Senin,09:00-12:00 WIB,10:32:24,92.4,2.9,Layanan Kompleks,Konversi Nilai & Pengajuan Cuti,Loket 2,10:32:24,7.78,10:40:11,0.0,7.78,0
+OBS-040,2026-10-12,Senin,09:00-12:00 WIB,10:42:27,102.45,10.05,Layanan Cepat,Surat Keterangan Aktif Kuliah,Loket 1,10:42:27,2.82,10:45:16,0.0,2.82,0
+OBS-041,2026-10-12,Senin,09:00-12:00 WIB,10:45:28,105.47,3.02,Layanan Cepat,Legalisir Transkrip/Ijazah,Loket 2,10:45:28,1.9,10:47:22,0.0,1.9,0
+OBS-042,2026-10-12,Senin,09:00-12:00 WIB,10:45:51,105.85,0.38,Layanan Cepat,Pengambilan/Cap Berkas Akademik,Loket 1,10:45:51,1.87,10:47:43,0.0,1.87,0
+OBS-043,2026-10-12,Senin,09:00-12:00 WIB,10:46:02,106.03,0.18,Layanan Kompleks,Verifikasi Berkas Skripsi/Yudisium,Loket 2,10:47:22,5.48,10:52:51,1.34,6.82,0
+OBS-044,2026-10-12,Senin,09:00-12:00 WIB,10:46:04,106.06,0.03,Layanan Cepat,Surat Keterangan Aktif Kuliah,Loket 1,10:47:43,2.63,10:50:21,1.66,4.29,1
+OBS-045,2026-10-12,Senin,09:00-12:00 WIB,10:48:58,108.96,2.9,Layanan Cepat,Legalisir Transkrip/Ijazah,Loket 1,10:50:21,2.95,10:53:18,1.39,4.34,0
+OBS-046,2026-10-12,Senin,09:00-12:00 WIB,10:49:05,109.09,0.13,Layanan Cepat,Pengambilan/Cap Berkas Akademik,Loket 2,10:52:51,1.97,10:54:49,3.76,5.73,1
+OBS-047,2026-10-12,Senin,09:00-12:00 WIB,10:49:34,109.56,0.47,Layanan Kompleks,Konversi Nilai & Pengajuan Cuti,Loket 1,10:53:18,4.23,10:57:32,3.74,7.97,2
+OBS-048,2026-10-12,Senin,09:00-12:00 WIB,10:51:01,111.01,1.45,Layanan Cepat,Legalisir Transkrip/Ijazah,Loket 2,10:54:49,2.6,10:57:25,3.81,6.41,2
+OBS-049,2026-10-12,Senin,09:00-12:00 WIB,10:51:32,111.53,0.52,Layanan Kompleks,Revisi & Kendala Pengisian KRS,Loket 2,10:57:25,2.68,11:00:06,5.89,8.57,3
+OBS-050,2026-10-12,Senin,09:00-12:00 WIB,10:53:34,113.56,2.03,Layanan Cepat,Surat Keterangan Aktif Kuliah,Loket 1,10:57:32,4.28,11:01:49,3.97,8.25,2
+OBS-051,2026-10-12,Senin,09:00-12:00 WIB,10:56:49,116.81,3.25,Layanan Cepat,Surat Keterangan Aktif Kuliah,Loket 2,11:00:06,2.33,11:02:26,3.29,5.62,2
+OBS-052,2026-10-12,Senin,09:00-12:00 WIB,10:58:20,118.34,1.53,Layanan Cepat,Legalisir Transkrip/Ijazah,Loket 1,11:01:49,2.25,11:04:04,3.47,5.72,1
+OBS-053,2026-10-12,Senin,09:00-12:00 WIB,11:01:04,121.07,2.73,Layanan Cepat,Legalisir Transkrip/Ijazah,Loket 2,11:02:26,2.32,11:04:45,1.36,3.68,1
+OBS-054,2026-10-12,Senin,09:00-12:00 WIB,11:06:05,126.09,5.02,Layanan Kompleks,Revisi & Kendala Pengisian KRS,Loket 1,11:06:05,5.08,11:11:10,0.0,5.08,0
+OBS-055,2026-10-12,Senin,09:00-12:00 WIB,11:06:47,126.79,0.7,Layanan Cepat,Pengambilan/Cap Berkas Akademik,Loket 2,11:06:47,2.95,11:09:44,0.0,2.95,0
+OBS-056,2026-10-12,Senin,09:00-12:00 WIB,11:07:02,127.04,0.25,Layanan Cepat,Surat Keterangan Aktif Kuliah,Loket 2,11:09:44,3.48,11:13:13,2.7,6.18,0
+OBS-057,2026-10-12,Senin,09:00-12:00 WIB,11:10:04,130.06,3.02,Layanan Kompleks,Verifikasi Berkas Skripsi/Yudisium,Loket 1,11:11:10,11.5,11:22:40,1.11,12.61,0
+OBS-058,2026-10-12,Senin,09:00-12:00 WIB,11:11:23,131.38,1.32,Layanan Cepat,Surat Keterangan Aktif Kuliah,Loket 2,11:13:13,2.32,11:15:32,1.84,4.16,0
+OBS-059,2026-10-12,Senin,09:00-12:00 WIB,11:13:14,133.23,1.85,Layanan Kompleks,Revisi & Kendala Pengisian KRS,Loket 2,11:15:32,5.0,11:20:32,2.31,7.31,0
+OBS-060,2026-10-12,Senin,09:00-12:00 WIB,11:13:22,133.36,0.13,Layanan Cepat,Legalisir Transkrip/Ijazah,Loket 2,11:20:32,2.55,11:23:05,7.18,9.73,1
+OBS-061,2026-10-12,Senin,09:00-12:00 WIB,11:14:20,134.33,0.97,Layanan Kompleks,Revisi & Kendala Pengisian KRS,Loket 1,11:22:40,3.85,11:26:31,8.34,12.19,2
+OBS-062,2026-10-12,Senin,09:00-12:00 WIB,11:14:22,134.36,0.03,Layanan Kompleks,Revisi & Kendala Pengisian KRS,Loket 2,11:23:05,8.3,11:31:23,8.73,17.03,3
+OBS-063,2026-10-12,Senin,09:00-12:00 WIB,11:15:38,135.64,1.28,Layanan Kompleks,Verifikasi Berkas Skripsi/Yudisium,Loket 1,11:26:31,3.28,11:29:48,10.88,14.16,3
+OBS-064,2026-10-12,Senin,09:00-12:00 WIB,11:16:16,136.26,0.62,Layanan Kompleks,Revisi & Kendala Pengisian KRS,Loket 1,11:29:48,5.17,11:34:58,13.54,18.71,4
+OBS-065,2026-10-12,Senin,09:00-12:00 WIB,11:18:25,138.41,2.15,Layanan Kompleks,Revisi & Kendala Pengisian KRS,Loket 2,11:31:23,7.75,11:39:08,12.98,20.73,5
+OBS-066,2026-10-12,Senin,09:00-12:00 WIB,11:18:28,138.46,0.05,Layanan Cepat,Surat Keterangan Aktif Kuliah,Loket 1,11:34:58,1.37,11:36:20,16.51,17.88,6
+OBS-067,2026-10-12,Senin,09:00-12:00 WIB,11:20:20,140.34,1.88,Layanan Kompleks,Verifikasi Berkas Skripsi/Yudisium,Loket 1,11:36:20,5.8,11:42:08,16.0,21.8,7
+OBS-068,2026-10-12,Senin,09:00-12:00 WIB,11:20:23,140.39,0.05,Layanan Cepat,Pengambilan/Cap Berkas Akademik,Loket 2,11:39:08,2.25,11:41:23,18.75,21.0,8
+OBS-069,2026-10-12,Senin,09:00-12:00 WIB,11:22:16,142.27,1.88,Layanan Cepat,Legalisir Transkrip/Ijazah,Loket 2,11:41:23,4.98,11:46:22,19.12,24.1,8
+OBS-070,2026-10-12,Senin,09:00-12:00 WIB,11:25:24,145.4,3.13,Layanan Kompleks,Konversi Nilai & Pengajuan Cuti,Loket 1,11:42:08,5.05,11:47:11,16.74,21.79,7
+OBS-071,2026-10-12,Senin,09:00-12:00 WIB,11:27:02,147.03,1.63,Layanan Kompleks,Verifikasi Berkas Skripsi/Yudisium,Loket 2,11:46:22,5.08,11:51:27,19.34,24.42,7
+OBS-072,2026-10-12,Senin,09:00-12:00 WIB,11:27:05,147.08,0.05,Layanan Cepat,Pengambilan/Cap Berkas Akademik,Loket 1,11:47:11,1.65,11:48:50,20.11,21.76,8
+OBS-073,2026-10-12,Senin,09:00-12:00 WIB,11:29:16,149.26,2.18,Layanan Cepat,Surat Keterangan Aktif Kuliah,Loket 1,11:48:50,2.68,11:51:31,19.58,22.26,9
+OBS-074,2026-10-12,Senin,09:00-12:00 WIB,11:30:40,150.66,1.4,Layanan Cepat,Pengambilan/Cap Berkas Akademik,Loket 2,11:51:27,2.52,11:53:58,20.79,23.31,9
+OBS-075,2026-10-12,Senin,09:00-12:00 WIB,11:31:05,151.08,0.42,Layanan Cepat,Surat Keterangan Aktif Kuliah,Loket 1,11:51:31,2.18,11:53:42,20.44,22.62,10
+OBS-076,2026-10-12,Senin,09:00-12:00 WIB,11:31:52,151.86,0.78,Layanan Kompleks,Verifikasi Berkas Skripsi/Yudisium,Loket 1,11:53:42,2.65,11:56:21,21.84,24.49,10
+OBS-077,2026-10-12,Senin,09:00-12:00 WIB,11:39:53,159.89,8.03,Layanan Kompleks,Revisi & Kendala Pengisian KRS,Loket 2,11:53:58,2.4,11:56:22,14.08,16.48,8
+OBS-078,2026-10-12,Senin,09:00-12:00 WIB,11:43:07,163.12,3.23,Layanan Kompleks,Verifikasi Berkas Skripsi/Yudisium,Loket 1,11:56:21,3.45,11:59:48,13.23,16.68,7
+OBS-079,2026-10-12,Senin,09:00-12:00 WIB,11:43:56,163.94,0.82,Layanan Cepat,Surat Keterangan Aktif Kuliah,Loket 2,11:56:22,4.18,12:00:33,12.43,16.61,8
+OBS-080,2026-10-12,Senin,09:00-12:00 WIB,11:45:53,165.89,1.95,Layanan Cepat,Legalisir Transkrip/Ijazah,Loket 1,11:59:48,1.97,12:01:46,13.91,15.88,9
+OBS-081,2026-10-12,Senin,09:00-12:00 WIB,11:46:38,166.64,0.75,Layanan Cepat,Surat Keterangan Aktif Kuliah,Loket 2,12:00:33,1.62,12:02:10,13.91,15.53,9
+OBS-082,2026-10-12,Senin,09:00-12:00 WIB,11:50:43,170.71,4.07,Layanan Cepat,Surat Keterangan Aktif Kuliah,Loket 1,12:01:46,2.93,12:04:42,11.06,13.99,8
+OBS-083,2026-10-12,Senin,09:00-12:00 WIB,11:52:20,172.34,1.63,Layanan Cepat,Legalisir Transkrip/Ijazah,Loket 2,12:02:10,2.42,12:04:35,9.83,12.25,7
+OBS-084,2026-10-12,Senin,09:00-12:00 WIB,11:53:01,173.01,0.67,Layanan Cepat,Legalisir Transkrip/Ijazah,Loket 2,12:04:35,3.6,12:08:11,11.58,15.18,8
+OBS-085,2026-10-13,Selasa,09:00-12:00 WIB,09:02:01,2.02,2.02,Layanan Cepat,Pengambilan/Cap Berkas Akademik,Loket 1,09:02:01,1.03,09:03:03,0.0,1.03,0
+OBS-086,2026-10-13,Selasa,09:00-12:00 WIB,09:02:23,2.39,0.37,Layanan Cepat,Surat Keterangan Aktif Kuliah,Loket 2,09:02:23,2.4,09:04:47,0.0,2.4,0
+OBS-087,2026-10-13,Selasa,09:00-12:00 WIB,09:02:50,2.84,0.45,Layanan Cepat,Legalisir Transkrip/Ijazah,Loket 1,09:03:03,4.7,09:07:45,0.21,4.91,0
+OBS-088,2026-10-13,Selasa,09:00-12:00 WIB,09:11:53,11.89,9.05,Layanan Kompleks,Revisi & Kendala Pengisian KRS,Loket 2,09:11:53,6.72,09:18:37,0.0,6.72,0
+OBS-089,2026-10-13,Selasa,09:00-12:00 WIB,09:12:04,12.06,0.17,Layanan Cepat,Surat Keterangan Aktif Kuliah,Loket 1,09:12:04,2.87,09:14:56,0.0,2.87,0
+OBS-090,2026-10-13,Selasa,09:00-12:00 WIB,09:12:28,12.46,0.4,Layanan Kompleks,Revisi & Kendala Pengisian KRS,Loket 1,09:14:56,3.18,09:18:07,2.47,5.65,0
+OBS-091,2026-10-13,Selasa,09:00-12:00 WIB,09:14:55,14.91,2.45,Layanan Cepat,Surat Keterangan Aktif Kuliah,Loket 1,09:18:07,3.25,09:21:22,3.2,6.45,1
+OBS-092,2026-10-13,Selasa,09:00-12:00 WIB,09:16:34,16.56,1.65,Layanan Cepat,Surat Keterangan Aktif Kuliah,Loket 2,09:18:37,2.98,09:21:35,2.05,5.03,1
+OBS-093,2026-10-13,Selasa,09:00-12:00 WIB,09:17:55,17.91,1.35,Layanan Cepat,Pengambilan/Cap Berkas Akademik,Loket 1,09:21:22,1.58,09:22:56,3.45,5.03,2
+OBS-094,2026-10-13,Selasa,09:00-12:00 WIB,09:22:17,22.28,4.37,Layanan Cepat,Surat Keterangan Aktif Kuliah,Loket 2,09:22:17,3.08,09:25:22,0.0,3.08,0
+OBS-095,2026-10-13,Selasa,09:00-12:00 WIB,09:24:36,24.6,2.32,Layanan Cepat,Legalisir Transkrip/Ijazah,Loket 1,09:24:36,2.62,09:27:13,0.0,2.62,0
+OBS-096,2026-10-13,Selasa,09:00-12:00 WIB,09:29:42,29.7,5.1,Layanan Kompleks,Konversi Nilai & Pengajuan Cuti,Loket 2,09:29:42,5.47,09:35:10,0.0,5.47,0
+OBS-097,2026-10-13,Selasa,09:00-12:00 WIB,09:33:01,33.02,3.32,Layanan Cepat,Legalisir Transkrip/Ijazah,Loket 1,09:33:01,1.87,09:34:53,0.0,1.87,0
+OBS-098,2026-10-13,Selasa,09:00-12:00 WIB,09:33:35,33.59,0.57,Layanan Cepat,Legalisir Transkrip/Ijazah,Loket 1,09:34:53,2.78,09:37:40,1.3,4.08,0
+OBS-099,2026-10-13,Selasa,09:00-12:00 WIB,09:37:37,37.61,4.02,Layanan Kompleks,Konversi Nilai & Pengajuan Cuti,Loket 2,09:37:37,7.83,09:45:26,0.0,7.83,0
+OBS-100,2026-10-13,Selasa,09:00-12:00 WIB,09:38:01,38.01,0.4,Layanan Cepat,Surat Keterangan Aktif Kuliah,Loket 1,09:38:01,2.9,09:40:55,0.0,2.9,0
+OBS-101,2026-10-13,Selasa,09:00-12:00 WIB,09:38:31,38.51,0.5,Layanan Cepat,Legalisir Transkrip/Ijazah,Loket 1,09:40:55,2.73,09:43:38,2.4,5.13,0
+OBS-102,2026-10-13,Selasa,09:00-12:00 WIB,09:38:38,38.64,0.13,Layanan Cepat,Pengambilan/Cap Berkas Akademik,Loket 1,09:43:38,2.37,09:46:01,5.0,7.37,1
+OBS-103,2026-10-13,Selasa,09:00-12:00 WIB,09:39:31,39.52,0.88,Layanan Kompleks,Verifikasi Berkas Skripsi/Yudisium,Loket 2,09:45:26,2.88,09:48:19,5.92,8.8,2
+OBS-104,2026-10-13,Selasa,09:00-12:00 WIB,09:41:50,41.84,2.32,Layanan Cepat,Legalisir Transkrip/Ijazah,Loket 1,09:46:01,2.22,09:48:14,4.17,6.39,2
+OBS-105,2026-10-13,Selasa,09:00-12:00 WIB,09:42:17,42.29,0.45,Layanan Kompleks,Verifikasi Berkas Skripsi/Yudisium,Loket 1,09:48:14,9.43,09:57:40,5.94,15.37,3
+OBS-106,2026-10-13,Selasa,09:00-12:00 WIB,09:48:13,48.22,5.93,Layanan Kompleks,Konversi Nilai & Pengajuan Cuti,Loket 2,09:48:19,7.27,09:55:35,0.1,7.37,1
+OBS-107,2026-10-13,Selasa,09:00-12:00 WIB,09:48:24,48.4,0.18,Layanan Kompleks,Revisi & Kendala Pengisian KRS,Loket 2,09:55:35,7.48,10:03:04,7.19,14.67,0
+OBS-108,2026-10-13,Selasa,09:00-12:00 WIB,09:49:35,49.58,1.18,Layanan Cepat,Legalisir Transkrip/Ijazah,Loket 1,09:57:40,2.4,10:00:04,8.08,10.48,1
+OBS-109,2026-10-13,Selasa,09:00-12:00 WIB,09:49:37,49.61,0.03,Layanan Cepat,Legalisir Transkrip/Ijazah,Loket 1,10:00:04,4.12,10:04:11,10.45,14.57,2
+OBS-110,2026-10-13,Selasa,09:00-12:00 WIB,09:53:26,53.44,3.83,Layanan Cepat,Pengambilan/Cap Berkas Akademik,Loket 2,10:03:04,3.88,10:06:57,9.63,13.51,3
+OBS-111,2026-10-13,Selasa,09:00-12:00 WIB,09:54:19,54.31,0.87,Layanan Kompleks,Verifikasi Berkas Skripsi/Yudisium,Loket 1,10:04:11,8.67,10:12:51,9.87,18.54,4
+OBS-112,2026-10-13,Selasa,09:00-12:00 WIB,09:55:55,55.91,1.6,Layanan Cepat,Legalisir Transkrip/Ijazah,Loket 2,10:06:57,3.73,10:10:41,11.04,14.77,4
+OBS-113,2026-10-13,Selasa,09:00-12:00 WIB,10:00:29,60.49,4.58,Layanan Cepat,Pengambilan/Cap Berkas Akademik,Loket 2,10:10:41,3.07,10:13:45,10.19,13.26,3
+OBS-114,2026-10-13,Selasa,09:00-12:00 WIB,10:05:19,65.31,4.82,Layanan Cepat,Surat Keterangan Aktif Kuliah,Loket 1,10:12:51,3.22,10:16:04,7.54,10.76,2
+OBS-115,2026-10-13,Selasa,09:00-12:00 WIB,10:05:40,65.66,0.35,Layanan Cepat,Surat Keterangan Aktif Kuliah,Loket 2,10:13:45,1.45,10:15:12,8.09,9.54,3
+OBS-116,2026-10-13,Selasa,09:00-12:00 WIB,10:06:20,66.34,0.68,Layanan Cepat,Pengambilan/Cap Berkas Akademik,Loket 2,10:15:12,4.13,10:19:20,8.86,12.99,4
+OBS-117,2026-10-13,Selasa,09:00-12:00 WIB,10:18:04,78.06,11.72,Layanan Kompleks,Verifikasi Berkas Skripsi/Yudisium,Loket 1,10:18:04,6.93,10:24:59,0.0,6.93,0
+OBS-118,2026-10-13,Selasa,09:00-12:00 WIB,10:19:59,79.98,1.92,Layanan Kompleks,Revisi & Kendala Pengisian KRS,Loket 2,10:19:59,5.8,10:25:47,0.0,5.8,0
+OBS-119,2026-10-13,Selasa,09:00-12:00 WIB,10:20:08,80.13,0.15,Layanan Kompleks,Revisi & Kendala Pengisian KRS,Loket 1,10:24:59,2.92,10:27:55,4.86,7.78,0
+OBS-120,2026-10-13,Selasa,09:00-12:00 WIB,10:22:34,82.56,2.43,Layanan Kompleks,Verifikasi Berkas Skripsi/Yudisium,Loket 2,10:25:47,3.43,10:29:13,3.22,6.65,1
+OBS-121,2026-10-13,Selasa,09:00-12:00 WIB,10:26:19,86.31,3.75,Layanan Kompleks,Revisi & Kendala Pengisian KRS,Loket 1,10:27:55,6.72,10:34:38,1.6,8.32,0
+OBS-122,2026-10-13,Selasa,09:00-12:00 WIB,10:33:02,93.03,6.72,Layanan Kompleks,Revisi & Kendala Pengisian KRS,Loket 2,10:33:02,6.0,10:39:02,0.0,6.0,0
+OBS-123,2026-10-13,Selasa,09:00-12:00 WIB,10:33:27,93.45,0.42,Layanan Cepat,Pengambilan/Cap Berkas Akademik,Loket 1,10:34:38,3.25,10:37:53,1.18,4.43,0
+OBS-124,2026-10-13,Selasa,09:00-12:00 WIB,10:37:29,97.48,4.03,Layanan Cepat,Surat Keterangan Aktif Kuliah,Loket 1,10:37:53,6.18,10:44:04,0.4,6.58,0
+OBS-125,2026-10-13,Selasa,09:00-12:00 WIB,10:38:02,98.03,0.55,Layanan Kompleks,Konversi Nilai & Pengajuan Cuti,Loket 2,10:39:02,5.73,10:44:46,1.0,6.73,0
+OBS-126,2026-10-13,Selasa,09:00-12:00 WIB,10:38:05,98.08,0.05,Layanan Cepat,Legalisir Transkrip/Ijazah,Loket 1,10:44:04,2.32,10:46:23,5.98,8.3,1
+OBS-127,2026-10-13,Selasa,09:00-12:00 WIB,10:38:20,98.33,0.25,Layanan Cepat,Pengambilan/Cap Berkas Akademik,Loket 2,10:44:46,2.0,10:46:46,6.43,8.43,2
+OBS-128,2026-10-13,Selasa,09:00-12:00 WIB,10:40:12,100.2,1.87,Layanan Cepat,Legalisir Transkrip/Ijazah,Loket 1,10:46:23,2.15,10:48:32,6.18,8.33,2
+OBS-129,2026-10-13,Selasa,09:00-12:00 WIB,10:47:34,107.57,7.37,Layanan Cepat,Legalisir Transkrip/Ijazah,Loket 2,10:47:34,4.7,10:52:16,0.0,4.7,0
+OBS-130,2026-10-13,Selasa,09:00-12:00 WIB,10:52:01,112.02,4.45,Layanan Kompleks,Verifikasi Berkas Skripsi/Yudisium,Loket 1,10:52:01,3.93,10:55:57,0.0,3.93,0
+OBS-131,2026-10-13,Selasa,09:00-12:00 WIB,10:55:01,115.02,3.0,Layanan Kompleks,Revisi & Kendala Pengisian KRS,Loket 2,10:55:01,5.17,11:00:11,0.0,5.17,0
+OBS-132,2026-10-13,Selasa,09:00-12:00 WIB,11:01:11,121.19,6.17,Layanan Kompleks,Revisi & Kendala Pengisian KRS,Loket 1,11:01:11,11.15,11:12:20,0.0,11.15,0
+OBS-133,2026-10-13,Selasa,09:00-12:00 WIB,11:02:58,122.97,1.78,Layanan Cepat,Pengambilan/Cap Berkas Akademik,Loket 2,11:02:58,1.95,11:04:55,0.0,1.95,0
+OBS-134,2026-10-13,Selasa,09:00-12:00 WIB,11:03:04,123.07,0.1,Layanan Cepat,Surat Keterangan Aktif Kuliah,Loket 2,11:04:55,3.95,11:08:52,1.85,5.8,0
+OBS-135,2026-10-13,Selasa,09:00-12:00 WIB,11:03:15,123.25,0.18,Layanan Cepat,Surat Keterangan Aktif Kuliah,Loket 2,11:08:52,3.12,11:11:59,5.62,8.74,1
+OBS-136,2026-10-13,Selasa,09:00-12:00 WIB,11:05:08,125.13,1.88,Layanan Kompleks,Verifikasi Berkas Skripsi/Yudisium,Loket 2,11:11:59,6.47,11:18:28,6.86,13.33,1
+OBS-137,2026-10-13,Selasa,09:00-12:00 WIB,11:07:21,127.35,2.22,Layanan Kompleks,Verifikasi Berkas Skripsi/Yudisium,Loket 1,11:12:20,6.5,11:18:50,4.99,11.49,2
+OBS-138,2026-10-13,Selasa,09:00-12:00 WIB,11:08:43,128.72,1.37,Layanan Cepat,Pengambilan/Cap Berkas Akademik,Loket 2,11:18:28,3.3,11:21:46,9.74,13.04,3
+OBS-139,2026-10-13,Selasa,09:00-12:00 WIB,11:09:16,129.27,0.55,Layanan Kompleks,Konversi Nilai & Pengajuan Cuti,Loket 1,11:18:50,10.57,11:29:25,9.57,20.14,3
+OBS-140,2026-10-13,Selasa,09:00-12:00 WIB,11:10:00,130.0,0.73,Layanan Cepat,Pengambilan/Cap Berkas Akademik,Loket 2,11:21:46,2.13,11:23:53,11.76,13.89,4
+OBS-141,2026-10-13,Selasa,09:00-12:00 WIB,11:17:13,137.22,7.22,Layanan Kompleks,Konversi Nilai & Pengajuan Cuti,Loket 2,11:23:53,5.73,11:29:37,6.67,12.4,3
+OBS-142,2026-10-13,Selasa,09:00-12:00 WIB,11:17:59,137.99,0.77,Layanan Cepat,Pengambilan/Cap Berkas Akademik,Loket 1,11:29:25,1.15,11:30:34,11.42,12.57,4
+OBS-143,2026-10-13,Selasa,09:00-12:00 WIB,11:22:20,142.34,4.35,Layanan Cepat,Pengambilan/Cap Berkas Akademik,Loket 2,11:29:37,3.92,11:33:32,7.28,11.2,2
+OBS-144,2026-10-13,Selasa,09:00-12:00 WIB,11:24:26,144.44,2.1,Layanan Cepat,Surat Keterangan Aktif Kuliah,Loket 1,11:30:34,3.63,11:34:11,6.12,9.75,2
+OBS-145,2026-10-13,Selasa,09:00-12:00 WIB,11:25:05,145.09,0.65,Layanan Cepat,Surat Keterangan Aktif Kuliah,Loket 2,11:33:32,1.6,11:35:08,8.45,10.05,3
+OBS-146,2026-10-13,Selasa,09:00-12:00 WIB,11:31:02,151.04,5.95,Layanan Cepat,Legalisir Transkrip/Ijazah,Loket 1,11:34:11,2.72,11:36:55,3.15,5.87,1
+OBS-147,2026-10-13,Selasa,09:00-12:00 WIB,11:31:40,151.67,0.63,Layanan Cepat,Pengambilan/Cap Berkas Akademik,Loket 2,11:35:08,1.58,11:36:43,3.47,5.05,2
+OBS-148,2026-10-13,Selasa,09:00-12:00 WIB,11:34:55,154.92,3.25,Layanan Cepat,Legalisir Transkrip/Ijazah,Loket 2,11:36:43,2.82,11:39:32,1.8,4.62,1
+OBS-149,2026-10-13,Selasa,09:00-12:00 WIB,11:35:23,155.39,0.47,Layanan Cepat,Surat Keterangan Aktif Kuliah,Loket 1,11:36:55,3.05,11:39:58,1.52,4.57,1
+OBS-150,2026-10-13,Selasa,09:00-12:00 WIB,11:39:59,159.99,4.6,Layanan Cepat,Surat Keterangan Aktif Kuliah,Loket 2,11:39:59,3.27,11:43:16,0.0,3.27,0
+OBS-151,2026-10-13,Selasa,09:00-12:00 WIB,11:41:11,161.19,1.2,Layanan Kompleks,Verifikasi Berkas Skripsi/Yudisium,Loket 1,11:41:11,5.9,11:47:05,0.0,5.9,0
+OBS-152,2026-10-13,Selasa,09:00-12:00 WIB,11:42:58,162.97,1.78,Layanan Cepat,Pengambilan/Cap Berkas Akademik,Loket 2,11:43:16,3.65,11:46:55,0.29,3.94,0
+OBS-153,2026-10-13,Selasa,09:00-12:00 WIB,11:44:02,164.04,1.07,Layanan Kompleks,Revisi & Kendala Pengisian KRS,Loket 2,11:46:55,3.13,11:50:02,2.87,6.0,0
+OBS-154,2026-10-13,Selasa,09:00-12:00 WIB,11:46:49,166.82,2.78,Layanan Cepat,Legalisir Transkrip/Ijazah,Loket 1,11:47:05,2.35,11:49:26,0.27,2.62,1
+OBS-155,2026-10-13,Selasa,09:00-12:00 WIB,11:47:06,167.1,0.28,Layanan Kompleks,Revisi & Kendala Pengisian KRS,Loket 1,11:49:26,12.68,12:02:07,2.34,15.02,0
+OBS-156,2026-10-13,Selasa,09:00-12:00 WIB,11:47:52,167.87,0.77,Layanan Kompleks,Revisi & Kendala Pengisian KRS,Loket 2,11:50:02,6.38,11:56:25,2.17,8.55,1
+OBS-157,2026-10-13,Selasa,09:00-12:00 WIB,11:47:59,167.99,0.12,Layanan Cepat,Surat Keterangan Aktif Kuliah,Loket 2,11:56:25,2.18,11:58:36,8.43,10.61,2
+OBS-158,2026-10-13,Selasa,09:00-12:00 WIB,11:50:50,170.84,2.85,Layanan Cepat,Surat Keterangan Aktif Kuliah,Loket 2,11:58:36,2.08,12:00:41,7.76,9.84,1
+OBS-159,2026-10-13,Selasa,09:00-12:00 WIB,11:56:43,176.71,5.87,Layanan Cepat,Surat Keterangan Aktif Kuliah,Loket 2,12:00:41,2.53,12:03:13,3.97,6.5,1
+OBS-160,2026-10-13,Selasa,09:00-12:00 WIB,11:58:26,178.43,1.72,Layanan Cepat,Surat Keterangan Aktif Kuliah,Loket 1,12:02:07,2.3,12:04:25,3.69,5.99,2
+OBS-161,2026-10-14,Rabu,09:00-12:00 WIB,09:01:10,1.17,1.17,Layanan Cepat,Surat Keterangan Aktif Kuliah,Loket 1,09:01:10,2.47,09:03:38,0.0,2.47,0
+OBS-162,2026-10-14,Rabu,09:00-12:00 WIB,09:10:21,10.35,9.18,Layanan Kompleks,Revisi & Kendala Pengisian KRS,Loket 2,09:10:21,6.4,09:16:45,0.0,6.4,0
+OBS-163,2026-10-14,Rabu,09:00-12:00 WIB,09:16:51,16.85,6.5,Layanan Kompleks,Verifikasi Berkas Skripsi/Yudisium,Loket 1,09:16:51,16.33,09:33:11,0.0,16.33,0
+OBS-164,2026-10-14,Rabu,09:00-12:00 WIB,09:16:56,16.93,0.08,Layanan Cepat,Legalisir Transkrip/Ijazah,Loket 2,09:16:56,1.75,09:18:41,0.0,1.75,0
+OBS-165,2026-10-14,Rabu,09:00-12:00 WIB,09:19:01,19.01,2.08,Layanan Cepat,Surat Keterangan Aktif Kuliah,Loket 2,09:19:01,1.43,09:20:26,0.0,1.43,0
+OBS-166,2026-10-14,Rabu,09:00-12:00 WIB,09:20:19,20.31,1.3,Layanan Cepat,Surat Keterangan Aktif Kuliah,Loket 2,09:20:26,2.52,09:22:58,0.13,2.65,0
+OBS-167,2026-10-14,Rabu,09:00-12:00 WIB,09:22:01,22.01,1.7,Layanan Cepat,Surat Keterangan Aktif Kuliah,Loket 2,09:22:58,2.43,09:25:23,0.95,3.38,0
+OBS-168,2026-10-14,Rabu,09:00-12:00 WIB,09:25:56,25.94,3.93,Layanan Kompleks,Revisi & Kendala Pengisian KRS,Loket 2,09:25:56,5.75,09:31:41,0.0,5.75,0
+OBS-169,2026-10-14,Rabu,09:00-12:00 WIB,09:28:34,28.57,2.63,Layanan Kompleks,Revisi & Kendala Pengisian KRS,Loket 2,09:31:41,3.9,09:35:35,3.12,7.02,0
+OBS-170,2026-10-14,Rabu,09:00-12:00 WIB,09:30:25,30.42,1.85,Layanan Cepat,Pengambilan/Cap Berkas Akademik,Loket 1,09:33:11,2.33,09:35:31,2.76,5.09,1
+OBS-171,2026-10-14,Rabu,09:00-12:00 WIB,09:31:38,31.64,1.22,Layanan Cepat,Pengambilan/Cap Berkas Akademik,Loket 1,09:35:31,2.07,09:37:35,3.87,5.94,2
+OBS-172,2026-10-14,Rabu,09:00-12:00 WIB,09:42:43,42.72,11.08,Layanan Cepat,Surat Keterangan Aktif Kuliah,Loket 2,09:42:43,2.53,09:45:15,0.0,2.53,0
+OBS-173,2026-10-14,Rabu,09:00-12:00 WIB,09:43:46,43.77,1.05,Layanan Kompleks,Verifikasi Berkas Skripsi/Yudisium,Loket 1,09:43:46,7.42,09:51:11,0.0,7.42,0
+OBS-174,2026-10-14,Rabu,09:00-12:00 WIB,09:47:03,47.05,3.28,Layanan Cepat,Surat Keterangan Aktif Kuliah,Loket 2,09:47:03,2.02,09:49:04,0.0,2.02,0
+OBS-175,2026-10-14,Rabu,09:00-12:00 WIB,09:47:10,47.17,0.12,Layanan Cepat,Legalisir Transkrip/Ijazah,Loket 2,09:49:04,2.63,09:51:42,1.9,4.53,0
+OBS-176,2026-10-14,Rabu,09:00-12:00 WIB,09:48:26,48.44,1.27,Layanan Kompleks,Verifikasi Berkas Skripsi/Yudisium,Loket 1,09:51:11,2.5,09:53:41,2.75,5.25,1
+OBS-177,2026-10-14,Rabu,09:00-12:00 WIB,09:49:05,49.09,0.65,Layanan Cepat,Legalisir Transkrip/Ijazah,Loket 2,09:51:42,2.98,09:54:41,2.61,5.59,1
+OBS-178,2026-10-14,Rabu,09:00-12:00 WIB,09:52:19,52.31,3.22,Layanan Cepat,Legalisir Transkrip/Ijazah,Loket 1,09:53:41,2.18,09:55:52,1.38,3.56,0
+OBS-179,2026-10-14,Rabu,09:00-12:00 WIB,09:56:02,56.03,3.72,Layanan Kompleks,Konversi Nilai & Pengajuan Cuti,Loket 2,09:56:02,3.97,10:00:00,0.0,3.97,0
+OBS-180,2026-10-14,Rabu,09:00-12:00 WIB,09:56:07,56.11,0.08,Layanan Kompleks,Konversi Nilai & Pengajuan Cuti,Loket 1,09:56:07,6.53,10:02:38,0.0,6.53,0
+OBS-181,2026-10-14,Rabu,09:00-12:00 WIB,09:56:32,56.54,0.43,Layanan Cepat,Surat Keterangan Aktif Kuliah,Loket 2,10:00:00,2.65,10:02:39,3.46,6.11,0
+OBS-182,2026-10-14,Rabu,09:00-12:00 WIB,09:57:41,57.69,1.15,Layanan Cepat,Legalisir Transkrip/Ijazah,Loket 1,10:02:38,4.97,10:07:37,4.95,9.92,1
+OBS-183,2026-10-14,Rabu,09:00-12:00 WIB,09:59:02,59.04,1.35,Layanan Cepat,Surat Keterangan Aktif Kuliah,Loket 2,10:02:39,5.23,10:07:53,3.61,8.84,2
+OBS-184,2026-10-14,Rabu,09:00-12:00 WIB,10:02:01,62.02,2.98,Layanan Cepat,Pengambilan/Cap Berkas Akademik,Loket 1,10:07:37,1.93,10:09:32,5.59,7.52,2
+OBS-185,2026-10-14,Rabu,09:00-12:00 WIB,10:03:23,63.39,1.37,Layanan Cepat,Pengambilan/Cap Berkas Akademik,Loket 2,10:07:53,2.27,10:10:09,4.49,6.76,1
+OBS-186,2026-10-14,Rabu,09:00-12:00 WIB,10:06:46,66.76,3.37,Layanan Kompleks,Konversi Nilai & Pengajuan Cuti,Loket 1,10:09:32,12.53,10:22:04,2.78,15.31,2
+OBS-187,2026-10-14,Rabu,09:00-12:00 WIB,10:07:02,67.03,0.27,Layanan Kompleks,Revisi & Kendala Pengisian KRS,Loket 2,10:10:09,6.88,10:17:02,3.12,10.0,3
+OBS-188,2026-10-14,Rabu,09:00-12:00 WIB,10:08:40,68.66,1.63,Layanan Kompleks,Verifikasi Berkas Skripsi/Yudisium,Loket 2,10:17:02,5.87,10:22:54,8.37,14.24,2
+OBS-189,2026-10-14,Rabu,09:00-12:00 WIB,10:14:23,74.39,5.73,Layanan Cepat,Surat Keterangan Aktif Kuliah,Loket 1,10:22:04,1.77,10:23:50,7.68,9.45,1
+OBS-190,2026-10-14,Rabu,09:00-12:00 WIB,10:15:31,75.52,1.13,Layanan Cepat,Legalisir Transkrip/Ijazah,Loket 2,10:22:54,3.12,10:26:01,7.38,10.5,2
+OBS-191,2026-10-14,Rabu,09:00-12:00 WIB,10:19:02,79.04,3.52,Layanan Kompleks,Revisi & Kendala Pengisian KRS,Loket 1,10:23:50,6.07,10:29:55,4.8,10.87,2
+OBS-192,2026-10-14,Rabu,09:00-12:00 WIB,10:23:37,83.62,4.58,Layanan Kompleks,Konversi Nilai & Pengajuan Cuti,Loket 2,10:26:01,5.23,10:31:15,2.4,7.63,1
+OBS-193,2026-10-14,Rabu,09:00-12:00 WIB,10:27:31,87.52,3.9,Layanan Cepat,Surat Keterangan Aktif Kuliah,Loket 1,10:29:55,2.63,10:32:32,2.39,5.02,0
+OBS-194,2026-10-14,Rabu,09:00-12:00 WIB,10:29:17,89.29,1.77,Layanan Kompleks,Konversi Nilai & Pengajuan Cuti,Loket 2,10:31:15,3.72,10:34:58,1.96,5.68,1
+OBS-195,2026-10-14,Rabu,09:00-12:00 WIB,10:35:25,95.41,6.12,Layanan Cepat,Legalisir Transkrip/Ijazah,Loket 1,10:35:25,1.97,10:37:23,0.0,1.97,0
+OBS-196,2026-10-14,Rabu,09:00-12:00 WIB,10:37:20,97.33,1.92,Layanan Cepat,Legalisir Transkrip/Ijazah,Loket 2,10:37:20,5.43,10:42:46,0.0,5.43,0
+OBS-197,2026-10-14,Rabu,09:00-12:00 WIB,10:39:53,99.88,2.55,Layanan Cepat,Surat Keterangan Aktif Kuliah,Loket 1,10:39:53,1.53,10:41:25,0.0,1.53,0
+OBS-198,2026-10-14,Rabu,09:00-12:00 WIB,10:43:51,103.85,3.97,Layanan Cepat,Pengambilan/Cap Berkas Akademik,Loket 1,10:43:51,2.58,10:46:26,0.0,2.58,0
+OBS-199,2026-10-14,Rabu,09:00-12:00 WIB,10:47:50,107.83,3.98,Layanan Kompleks,Revisi & Kendala Pengisian KRS,Loket 2,10:47:50,7.37,10:55:12,0.0,7.37,0
+OBS-200,2026-10-14,Rabu,09:00-12:00 WIB,10:52:44,112.73,4.9,Layanan Kompleks,Revisi & Kendala Pengisian KRS,Loket 1,10:52:44,5.87,10:58:36,0.0,5.87,0
