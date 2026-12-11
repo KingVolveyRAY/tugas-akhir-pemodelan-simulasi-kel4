@@ -1,0 +1,383 @@
+{
+  "n_observations": 200,
+  "p_express": 0.61,
+  "p_complex": 0.39,
+  "empirical_stats": {
+    "interarrival": {
+      "mean": 2.3208,
+      "std": 2.2418,
+      "cv2": 0.933
+    },
+    "service_express": {
+      "n": 122,
+      "mean": 2.7245,
+      "std": 0.9604
+    },
+    "service_complex": {
+      "n": 78,
+      "mean": 6.0432,
+      "std": 2.7063
+    },
+    "service_all": {
+      "mean": 4.0188,
+      "std": 2.4552,
+      "cv2": 0.3732
+    },
+    "wait_time": {
+      "mean": 4.5983,
+      "std": 5.1712,
+      "median": 2.995,
+      "max": 21.84,
+      "p95": 16.0255,
+      "express_mean": 4.8825,
+      "complex_mean": 4.1538
+    },
+    "system_time": {
+      "mean": 8.6171,
+      "std": 5.357
+    }
+  },
+  "anderson_darling_expon_ia": {
+    "statistic": 0.3202,
+    "critical_5pct": 1.337,
+    "accepted_5pct": true
+  },
+  "selected_models": {
+    "interarrival": {
+      "distribution": "expon",
+      "params_raw": [
+        0.0,
+        2.3208499999999996
+      ],
+      "params_readable": {
+        "loc": 0.0,
+        "scale": 2.3208,
+        "rate_lambda": 0.4309
+      },
+      "ks_stat": 0.0446,
+      "ks_pvalue": 0.8049,
+      "chi2_stat": 8.1,
+      "chi2_dof": 8,
+      "chi2_pvalue": 0.4238,
+      "log_likelihood": -368.39,
+      "aic": 738.77,
+      "bic": 742.07,
+      "fit_valid_alpha_0_05": true
+    },
+    "service_express": {
+      "distribution": "lognorm",
+      "params_raw": [
+        0.3406784356883315,
+        0.0,
+        2.570779113685877
+      ],
+      "params_readable": {
+        "s_sigma": 0.3407,
+        "loc": 0.0,
+        "scale": 2.5708,
+        "mu_log": 0.9442
+      },
+      "ks_stat": 0.0472,
+      "ks_pvalue": 0.9367,
+      "chi2_stat": 4.8197,
+      "chi2_dof": 5,
+      "chi2_pvalue": 0.4383,
+      "log_likelihood": -156.93,
+      "aic": 317.86,
+      "bic": 323.47,
+      "fit_valid_alpha_0_05": true
+    },
+    "service_complex": {
+      "distribution": "gamma",
+      "params_raw": [
+        5.744567658517095,
+        0.0,
+        1.0519860653473658
+      ],
+      "params_readable": {
+        "a_shape": 5.7446,
+        "loc": 0.0,
+        "scale": 1.052
+      },
+      "ks_stat": 0.0694,
+      "ks_pvalue": 0.8215,
+      "chi2_stat": 3.4103,
+      "chi2_dof": 2,
+      "chi2_pvalue": 0.1817,
+      "log_likelihood": -178.09,
+      "aic": 360.17,
+      "bic": 364.88,
+      "fit_valid_alpha_0_05": true
+    }
+  },
+  "all_candidates": {
+    "interarrival": [
+      {
+        "distribution": "expon",
+        "params_raw": [
+          0.0,
+          2.3208499999999996
+        ],
+        "params_readable": {
+          "loc": 0.0,
+          "scale": 2.3208,
+          "rate_lambda": 0.4309
+        },
+        "ks_stat": 0.0446,
+        "ks_pvalue": 0.8049,
+        "chi2_stat": 8.1,
+        "chi2_dof": 8,
+        "chi2_pvalue": 0.4238,
+        "log_likelihood": -368.39,
+        "aic": 738.77,
+        "bic": 742.07,
+        "fit_valid_alpha_0_05": true
+      },
+      {
+        "distribution": "weibull_min",
+        "params_raw": [
+          1.0082238448477834,
+          0.0,
+          2.328653868724455
+        ],
+        "params_readable": {
+          "c_shape": 1.0082,
+          "loc": 0.0,
+          "scale": 2.3287
+        },
+        "ks_stat": 0.0424,
+        "ks_pvalue": 0.8499,
+        "chi2_stat": 8.2,
+        "chi2_dof": 7,
+        "chi2_pvalue": 0.3153,
+        "log_likelihood": -368.38,
+        "aic": 740.75,
+        "bic": 747.35,
+        "fit_valid_alpha_0_05": true
+      },
+      {
+        "distribution": "gamma",
+        "params_raw": [
+          0.9993273263544985,
+          0.0,
+          2.322412225498083
+        ],
+        "params_readable": {
+          "a_shape": 0.9993,
+          "loc": 0.0,
+          "scale": 2.3224
+        },
+        "ks_stat": 0.0447,
+        "ks_pvalue": 0.8029,
+        "chi2_stat": 8.1,
+        "chi2_dof": 7,
+        "chi2_pvalue": 0.3239,
+        "log_likelihood": -368.39,
+        "aic": 740.77,
+        "bic": 747.37,
+        "fit_valid_alpha_0_05": true
+      },
+      {
+        "distribution": "lognorm",
+        "params_raw": [
+          1.2842358788237036,
+          0.0,
+          1.3024976428542479
+        ],
+        "params_readable": {
+          "s_sigma": 1.2842,
+          "loc": 0.0,
+          "scale": 1.3025,
+          "mu_log": 0.2643
+        },
+        "ks_stat": 0.1093,
+        "ks_pvalue": 0.0155,
+        "chi2_stat": 23.2,
+        "chi2_dof": 7,
+        "chi2_pvalue": 0.0016,
+        "log_likelihood": -386.68,
+        "aic": 777.35,
+        "bic": 783.95,
+        "fit_valid_alpha_0_05": false
+      }
+    ],
+    "service_express": [
+      {
+        "distribution": "lognorm",
+        "params_raw": [
+          0.3406784356883315,
+          0.0,
+          2.570779113685877
+        ],
+        "params_readable": {
+          "s_sigma": 0.3407,
+          "loc": 0.0,
+          "scale": 2.5708,
+          "mu_log": 0.9442
+        },
+        "ks_stat": 0.0472,
+        "ks_pvalue": 0.9367,
+        "chi2_stat": 4.8197,
+        "chi2_dof": 5,
+        "chi2_pvalue": 0.4383,
+        "log_likelihood": -156.93,
+        "aic": 317.86,
+        "bic": 323.47,
+        "fit_valid_alpha_0_05": true
+      },
+      {
+        "distribution": "gamma",
+        "params_raw": [
+          8.772326861509919,
+          0.0,
+          0.310579876893958
+        ],
+        "params_readable": {
+          "a_shape": 8.7723,
+          "loc": 0.0,
+          "scale": 0.3106
+        },
+        "ks_stat": 0.0645,
+        "ks_pvalue": 0.6656,
+        "chi2_stat": 6.1311,
+        "chi2_dof": 5,
+        "chi2_pvalue": 0.2937,
+        "log_likelihood": -158.15,
+        "aic": 320.3,
+        "bic": 325.91,
+        "fit_valid_alpha_0_05": true
+      },
+      {
+        "distribution": "weibull_min",
+        "params_raw": [
+          2.9522835621258126,
+          0.0,
+          3.0500338338236594
+        ],
+        "params_readable": {
+          "c_shape": 2.9523,
+          "loc": 0.0,
+          "scale": 3.05
+        },
+        "ks_stat": 0.1062,
+        "ks_pvalue": 0.1186,
+        "chi2_stat": 15.9672,
+        "chi2_dof": 5,
+        "chi2_pvalue": 0.0069,
+        "log_likelihood": -166.69,
+        "aic": 337.38,
+        "bic": 342.99,
+        "fit_valid_alpha_0_05": false
+      },
+      {
+        "distribution": "norm",
+        "params_raw": [
+          2.7245081967213114,
+          0.9564390089293024
+        ],
+        "params_readable": {
+          "loc": 2.7245,
+          "scale": 0.9564
+        },
+        "ks_stat": 0.1087,
+        "ks_pvalue": 0.1037,
+        "chi2_stat": 12.2951,
+        "chi2_dof": 5,
+        "chi2_pvalue": 0.031,
+        "log_likelihood": -167.68,
+        "aic": 339.35,
+        "bic": 344.96,
+        "fit_valid_alpha_0_05": false
+      }
+    ],
+    "service_complex": [
+      {
+        "distribution": "lognorm",
+        "params_raw": [
+          0.42013764388811675,
+          0.0,
+          5.525523900759684
+        ],
+        "params_readable": {
+          "s_sigma": 0.4201,
+          "loc": 0.0,
+          "scale": 5.5255,
+          "mu_log": 1.7094
+        },
+        "ks_stat": 0.0729,
+        "ks_pvalue": 0.7736,
+        "chi2_stat": 5.9744,
+        "chi2_dof": 2,
+        "chi2_pvalue": 0.0504,
+        "log_likelihood": -176.37,
+        "aic": 356.74,
+        "bic": 361.45,
+        "fit_valid_alpha_0_05": true
+      },
+      {
+        "distribution": "gamma",
+        "params_raw": [
+          5.744567658517095,
+          0.0,
+          1.0519860653473658
+        ],
+        "params_readable": {
+          "a_shape": 5.7446,
+          "loc": 0.0,
+          "scale": 1.052
+        },
+        "ks_stat": 0.0694,
+        "ks_pvalue": 0.8215,
+        "chi2_stat": 3.4103,
+        "chi2_dof": 2,
+        "chi2_pvalue": 0.1817,
+        "log_likelihood": -178.09,
+        "aic": 360.17,
+        "bic": 364.88,
+        "fit_valid_alpha_0_05": true
+      },
+      {
+        "distribution": "weibull_min",
+        "params_raw": [
+          2.366304410425331,
+          0.0,
+          6.834346627394587
+        ],
+        "params_readable": {
+          "c_shape": 2.3663,
+          "loc": 0.0,
+          "scale": 6.8343
+        },
+        "ks_stat": 0.1034,
+        "ks_pvalue": 0.351,
+        "chi2_stat": 4.9487,
+        "chi2_dof": 2,
+        "chi2_pvalue": 0.0842,
+        "log_likelihood": -183.38,
+        "aic": 370.77,
+        "bic": 375.48,
+        "fit_valid_alpha_0_05": true
+      },
+      {
+        "distribution": "norm",
+        "params_raw": [
+          6.043205128205129,
+          2.688874749678921
+        ],
+        "params_readable": {
+          "loc": 6.0432,
+          "scale": 2.6889
+        },
+        "ks_stat": 0.1058,
+        "ks_pvalue": 0.3243,
+        "chi2_stat": 4.6923,
+        "chi2_dof": 2,
+        "chi2_pvalue": 0.0957,
+        "log_likelihood": -187.83,
+        "aic": 379.66,
+        "bic": 384.37,
+        "fit_valid_alpha_0_05": true
+      }
+    ]
+  }
+}

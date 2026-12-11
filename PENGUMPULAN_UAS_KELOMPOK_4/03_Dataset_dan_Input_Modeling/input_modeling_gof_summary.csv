@@ -1,0 +1,13 @@
+variabel,peringkat_aic,distribusi,parameter,ks_statistic,ks_pvalue,chi2_statistic,chi2_dof,chi2_pvalue,aic,bic,valid_alpha_0_05
+Waktu Antar-Kedatangan,1,expon,"{""loc"": 0.0, ""scale"": 2.3208, ""rate_lambda"": 0.4309}",0.0446,0.8049,8.1,8,0.4238,738.77,742.07,True
+Waktu Antar-Kedatangan,2,weibull_min,"{""c_shape"": 1.0082, ""loc"": 0.0, ""scale"": 2.3287}",0.0424,0.8499,8.2,7,0.3153,740.75,747.35,True
+Waktu Antar-Kedatangan,3,gamma,"{""a_shape"": 0.9993, ""loc"": 0.0, ""scale"": 2.3224}",0.0447,0.8029,8.1,7,0.3239,740.77,747.37,True
+Waktu Antar-Kedatangan,4,lognorm,"{""s_sigma"": 1.2842, ""loc"": 0.0, ""scale"": 1.3025, ""mu_log"": 0.2643}",0.1093,0.0155,23.2,7,0.0016,777.35,783.95,False
+Durasi Layanan Cepat,1,lognorm,"{""s_sigma"": 0.3407, ""loc"": 0.0, ""scale"": 2.5708, ""mu_log"": 0.9442}",0.0472,0.9367,4.8197,5,0.4383,317.86,323.47,True
+Durasi Layanan Cepat,2,gamma,"{""a_shape"": 8.7723, ""loc"": 0.0, ""scale"": 0.3106}",0.0645,0.6656,6.1311,5,0.2937,320.3,325.91,True
+Durasi Layanan Cepat,3,weibull_min,"{""c_shape"": 2.9523, ""loc"": 0.0, ""scale"": 3.05}",0.1062,0.1186,15.9672,5,0.0069,337.38,342.99,False
+Durasi Layanan Cepat,4,norm,"{""loc"": 2.7245, ""scale"": 0.9564}",0.1087,0.1037,12.2951,5,0.031,339.35,344.96,False
+Durasi Layanan Kompleks,1,lognorm,"{""s_sigma"": 0.4201, ""loc"": 0.0, ""scale"": 5.5255, ""mu_log"": 1.7094}",0.0729,0.7736,5.9744,2,0.0504,356.74,361.45,True
+Durasi Layanan Kompleks,2,gamma,"{""a_shape"": 5.7446, ""loc"": 0.0, ""scale"": 1.052}",0.0694,0.8215,3.4103,2,0.1817,360.17,364.88,True
+Durasi Layanan Kompleks,3,weibull_min,"{""c_shape"": 2.3663, ""loc"": 0.0, ""scale"": 6.8343}",0.1034,0.351,4.9487,2,0.0842,370.77,375.48,True
+Durasi Layanan Kompleks,4,norm,"{""loc"": 6.0432, ""scale"": 2.6889}",0.1058,0.3243,4.6923,2,0.0957,379.66,384.37,True

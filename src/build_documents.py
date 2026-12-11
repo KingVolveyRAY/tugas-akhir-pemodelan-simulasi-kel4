@@ -116,11 +116,11 @@ def _set_cell_margins(cell, top=80, bottom=80, left=110, right=110) -> None:
     tcPr.append(tcMar)
 
 
-def _set_table_borders(table, border_color="B0BEC5", header_bottom="1F4E78") -> None:
+def _set_table_borders(table, border_color="000000", header_bottom="000000") -> None:
     tblPr = table._tbl.tblPr
     borders = parse_xml(
         f'<w:tblBorders {nsdecls("w")}>'
-        f'<w:top w:val="single" w:sz="6" w:space="0" w:color="{header_bottom}"/>'
+        f'<w:top w:val="single" w:sz="8" w:space="0" w:color="{header_bottom}"/>'
         f'<w:bottom w:val="single" w:sz="8" w:space="0" w:color="{header_bottom}"/>'
         f'<w:insideH w:val="single" w:sz="4" w:space="0" w:color="{border_color}"/>'
         f'<w:left w:val="none"/><w:right w:val="none"/><w:insideV w:val="none"/>'
@@ -129,7 +129,7 @@ def _set_table_borders(table, border_color="B0BEC5", header_bottom="1F4E78") -> 
     tblPr.append(borders)
 
 
-def _set_box_borders(table, border_color="1F4E78") -> None:
+def _set_box_borders(table, border_color="000000") -> None:
     tblPr = table._tbl.tblPr
     borders = parse_xml(
         f'<w:tblBorders {nsdecls("w")}>'
@@ -137,8 +137,8 @@ def _set_box_borders(table, border_color="1F4E78") -> None:
         f'<w:bottom w:val="single" w:sz="6" w:space="0" w:color="{border_color}"/>'
         f'<w:left w:val="single" w:sz="6" w:space="0" w:color="{border_color}"/>'
         f'<w:right w:val="single" w:sz="6" w:space="0" w:color="{border_color}"/>'
-        f'<w:insideH w:val="single" w:sz="4" w:space="0" w:color="CBD5E1"/>'
-        f'<w:insideV w:val="single" w:sz="4" w:space="0" w:color="CBD5E1"/>'
+        f'<w:insideH w:val="single" w:sz="4" w:space="0" w:color="{border_color}"/>'
+        f'<w:insideV w:val="single" w:sz="4" w:space="0" w:color="{border_color}"/>'
         f'</w:tblBorders>'
     )
     tblPr.append(borders)
@@ -199,8 +199,16 @@ def _add_styled_table(
     _prevent_row_split(hdr_row)
     for c_i, h_txt in enumerate(headers):
         cell = hdr_row.cells[c_i]
-        _set_cell_shading(cell, "1F4E78")
+        _set_cell_shading(cell, "EDEDED")
         _set_cell_margins(cell, top=75, bottom=75, left=85, right=85)
+        if not box_borders:
+            cell._tc.get_or_add_tcPr().append(
+                parse_xml(
+                    f'<w:tcBorders {nsdecls("w")}>'
+                    f'<w:bottom w:val="single" w:sz="6" w:space="0" w:color="000000"/>'
+                    f'</w:tcBorders>'
+                )
+            )
         cell.vertical_alignment = WD_ALIGN_VERTICAL.CENTER
         p = cell.paragraphs[0]
         p.alignment = WD_ALIGN_PARAGRAPH.CENTER
@@ -211,7 +219,7 @@ def _add_styled_table(
         r.font.name = "Times New Roman"
         r.font.size = Pt(font_size)
         r.font.bold = True
-        r.font.color.rgb = RGBColor(255, 255, 255)
+        r.font.color.rgb = RGBColor(0, 0, 0)
         if col_widths_cm:
             cell.width = Cm(col_widths_cm[c_i])
 
@@ -219,7 +227,7 @@ def _add_styled_table(
     for r_i, row_vals in enumerate(rows):
         row = table.rows[r_i + 1]
         _prevent_row_split(row)
-        bg = "F8FAFC" if r_i % 2 == 1 else "FFFFFF"
+        bg = "FFFFFF"
         for c_i, val in enumerate(row_vals):
             cell = row.cells[c_i]
             _set_cell_shading(cell, bg)
@@ -233,6 +241,7 @@ def _add_styled_table(
             r = p.add_run(str(val))
             r.font.name = "Times New Roman"
             r.font.size = Pt(font_size)
+            r.font.color.rgb = RGBColor(0, 0, 0)
             if col_widths_cm:
                 cell.width = Cm(col_widths_cm[c_i])
 
@@ -258,11 +267,11 @@ def build_laporan_ilmiah() -> Path:
     raw_df, gof_df, sum_df, trace_df, im_res, stat_res = _load_all_results()
     doc = docx.Document()
 
-    # Konfigurasi gaya Normal: Times New Roman 12pt, 1.5 spasi
+    # Konfigurasi gaya Normal: Times New Roman 12pt, 1.5 spasi, warna hitam standar
     normal = doc.styles["Normal"]
     normal.font.name = "Times New Roman"
     normal.font.size = Pt(12)
-    normal.font.color.rgb = RGBColor(20, 20, 20)
+    normal.font.color.rgb = RGBColor(0, 0, 0)
     normal.paragraph_format.line_spacing = 1.5
     normal.paragraph_format.space_after = Pt(6)
 
@@ -283,11 +292,12 @@ def build_laporan_ilmiah() -> Path:
     fr1 = fp.add_run("Kelompok 4 — Teknik Informatika FST UIN Syarif Hidayatullah Jakarta   |   Halaman ")
     fr1.font.name = "Times New Roman"
     fr1.font.size = Pt(9.5)
-    fr1.font.color.rgb = RGBColor(100, 116, 139)
+    fr1.font.color.rgb = RGBColor(0, 0, 0)
     fr_pg = fp.add_run()
     fr_pg.font.name = "Times New Roman"
     fr_pg.font.size = Pt(9.5)
     fr_pg.font.bold = True
+    fr_pg.font.color.rgb = RGBColor(0, 0, 0)
     _add_page_number_to_run(fr_pg)
 
     def add_p(text: str, bold=False, italic=False, align=WD_ALIGN_PARAGRAPH.JUSTIFY, size=12, space_after=6, space_before=0, line_spacing=1.5):
@@ -301,6 +311,7 @@ def build_laporan_ilmiah() -> Path:
         r.font.size = Pt(size)
         r.font.bold = bold
         r.font.italic = italic
+        r.font.color.rgb = RGBColor(0, 0, 0)
         return p
 
     def add_chapter_heading(bab: str, title: str, page_break=True):
@@ -315,7 +326,7 @@ def build_laporan_ilmiah() -> Path:
         r1.font.name = "Times New Roman"
         r1.font.size = Pt(14)
         r1.font.bold = True
-        r1.font.color.rgb = RGBColor(31, 78, 120)
+        r1.font.color.rgb = RGBColor(0, 0, 0)
 
         p2 = doc.add_paragraph()
         p2.alignment = WD_ALIGN_PARAGRAPH.CENTER
@@ -326,7 +337,7 @@ def build_laporan_ilmiah() -> Path:
         r2.font.name = "Times New Roman"
         r2.font.size = Pt(14)
         r2.font.bold = True
-        r2.font.color.rgb = RGBColor(31, 78, 120)
+        r2.font.color.rgb = RGBColor(0, 0, 0)
 
     def add_sub_heading(text: str):
         p = doc.add_paragraph()
@@ -338,7 +349,7 @@ def build_laporan_ilmiah() -> Path:
         r.font.name = "Times New Roman"
         r.font.size = Pt(12)
         r.font.bold = True
-        r.font.color.rgb = RGBColor(20, 54, 90)
+        r.font.color.rgb = RGBColor(0, 0, 0)
         return p
 
     def add_bullet(lead: str, body: str):
@@ -1361,7 +1372,7 @@ def build_contribution_sheet() -> Path:
     hdr_tbl._tbl.tblPr.append(
         parse_xml(
             f'<w:tblBorders {nsdecls("w")}>'
-            f'<w:bottom w:val="single" w:sz="12" w:space="0" w:color="1F4E78"/>'
+            f'<w:bottom w:val="single" w:sz="12" w:space="0" w:color="000000"/>'
             f'<w:top w:val="none"/><w:left w:val="none"/><w:right w:val="none"/><w:insideH w:val="none"/><w:insideV w:val="none"/>'
             f'</w:tblBorders>'
         )

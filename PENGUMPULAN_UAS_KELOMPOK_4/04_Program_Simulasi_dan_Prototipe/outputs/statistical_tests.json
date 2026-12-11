@@ -1,0 +1,143 @@
+{
+  "experiment_config": {
+    "n_replications": 30,
+    "session_duration_min": 180.0,
+    "total_runs": 120,
+    "common_random_numbers": true
+  },
+  "verification": {
+    "littles_law_max_L_abs_err": 5.329070518200751e-15,
+    "littles_law_max_Lq_abs_err": 1.7763568394002505e-15,
+    "littles_law_verified": true,
+    "analytical_steady_state_reference": {
+      "lambda_per_min": 0.4309,
+      "mean_service_min": 4.0188,
+      "rho": 0.8658,
+      "mmc_erlang_c_pwait": 0.8036,
+      "mmc_Wq_min": 12.0338,
+      "mmc_Lq": 5.1852,
+      "mmc_W_min": 16.0526,
+      "mmc_L": 6.9168,
+      "ggc_allen_cunneen_Wq_min": 8.2624,
+      "ggc_allen_cunneen_Lq": 3.5602,
+      "ggc_allen_cunneen_W_min": 12.2812,
+      "ggc_allen_cunneen_L": 5.2918
+    }
+  },
+  "validation_baseline_vs_empirical": {
+    "empirical_mean_wait_min": 4.5983,
+    "empirical_std_wait_min": 5.1712,
+    "sim_baseline_mean_wait_min": 5.0307,
+    "sim_baseline_ci95_wait": [
+      3.6711,
+      6.3902
+    ],
+    "rel_diff_wait_pct": 9.4,
+    "one_sample_t_wait_stat": 0.6504,
+    "one_sample_t_wait_pvalue": 0.5205,
+    "empirical_mean_sys_min": 8.6171,
+    "sim_baseline_mean_sys_min": 9.1074,
+    "one_sample_t_sys_stat": 0.7245,
+    "one_sample_t_sys_pvalue": 0.4745,
+    "customer_level_welch_t_stat": 0.2307,
+    "customer_level_welch_t_pvalue": 0.8177,
+    "validation_passed_alpha_0_05": true
+  },
+  "anova_and_nonparametric": {
+    "one_way_anova_F": 16.7114,
+    "one_way_anova_pvalue": 4.335455235185097e-09,
+    "eta_squared": 0.3018,
+    "kruskal_wallis_H": 43.203,
+    "kruskal_wallis_pvalue": 2.2285101246317353e-09,
+    "levene_variance_F": 10.5419,
+    "levene_variance_pvalue": 0.0
+  },
+  "tukey_hsd_posthoc": [
+    {
+      "pair": "baseline vs express_work_stealing",
+      "mean_diff_min": 0.553,
+      "statistic": 0.553,
+      "pvalue": 0.8169057721014186,
+      "ci95_lo": -1.0912,
+      "ci95_hi": 2.1972,
+      "significant_alpha_0_05": false
+    },
+    {
+      "pair": "baseline vs dynamic_peak_assist",
+      "mean_diff_min": 3.2249,
+      "statistic": 3.2249,
+      "pvalue": 7.5017674204813645e-06,
+      "ci95_lo": 1.5807,
+      "ci95_hi": 4.8691,
+      "significant_alpha_0_05": true
+    },
+    {
+      "pair": "baseline vs hybrid_qr_express",
+      "mean_diff_min": 3.576,
+      "statistic": 3.576,
+      "pvalue": 6.351885710742522e-07,
+      "ci95_lo": 1.9318,
+      "ci95_hi": 5.2203,
+      "significant_alpha_0_05": true
+    },
+    {
+      "pair": "express_work_stealing vs dynamic_peak_assist",
+      "mean_diff_min": 2.6719,
+      "statistic": 2.6719,
+      "pvalue": 0.0002652479959681653,
+      "ci95_lo": 1.0277,
+      "ci95_hi": 4.3161,
+      "significant_alpha_0_05": true
+    },
+    {
+      "pair": "express_work_stealing vs hybrid_qr_express",
+      "mean_diff_min": 3.023,
+      "statistic": 3.023,
+      "pvalue": 2.8975784888696232e-05,
+      "ci95_lo": 1.3788,
+      "ci95_hi": 4.6673,
+      "significant_alpha_0_05": true
+    },
+    {
+      "pair": "dynamic_peak_assist vs hybrid_qr_express",
+      "mean_diff_min": 0.3511,
+      "statistic": 0.3511,
+      "pvalue": 0.9445663490801163,
+      "ci95_lo": -1.2931,
+      "ci95_hi": 1.9953,
+      "significant_alpha_0_05": false
+    }
+  ],
+  "pairwise_vs_baseline": [
+    {
+      "comparison": "baseline vs express_work_stealing",
+      "mean_diff_min": 0.553,
+      "reduction_pct": 10.99,
+      "paired_t_stat": 3.3595,
+      "paired_pvalue": 0.0022007323465549505,
+      "welch_t_stat": 0.6508,
+      "welch_pvalue": 0.5179031746593554,
+      "cohens_d_paired": 0.6134
+    },
+    {
+      "comparison": "baseline vs dynamic_peak_assist",
+      "mean_diff_min": 3.2249,
+      "reduction_pct": 64.11,
+      "paired_t_stat": 5.6902,
+      "paired_pvalue": 3.7374908243253987e-06,
+      "welch_t_stat": 4.6503,
+      "welch_pvalue": 4.8331613209184e-05,
+      "cohens_d_paired": 1.0389
+    },
+    {
+      "comparison": "baseline vs hybrid_qr_express",
+      "mean_diff_min": 3.576,
+      "reduction_pct": 71.08,
+      "paired_t_stat": 7.1364,
+      "paired_pvalue": 7.462488509757797e-08,
+      "welch_t_stat": 5.1809,
+      "welch_pvalue": 1.0394067627070858e-05,
+      "cohens_d_paired": 1.3029
+    }
+  ]
+}

@@ -51,6 +51,7 @@ Seluruh berkas yang dipersyaratkan pada panduan proyek telah disusun, diverifika
 | **4. Prototipe Matematis & Excel** | Model analitik $M/M/c$ Erlang-C & $G/G/c$ Kingman, trace-driven 50 event (`IF/MIN/MAX`, galat $0.0000$), & Monte Carlo | [`spreadsheet/prototipe_antrean_loket.xlsx`](spreadsheet/prototipe_antrean_loket.xlsx) |
 | **5. Kode Simulasi & Analisis Statistik** | Engine DES Python SimPy, generator CRN, skrip V&V, ANOVA/Tukey HSD, & pembangkit grafik 300 DPI | [`src/main.py`](src/main.py) • [`src/simulation_model.py`](src/simulation_model.py) • [`src/run_experiments.py`](src/run_experiments.py) |
 | **6. Lembar Kontribusi Kelompok 4** | Rincian pembagian peran, tugas spesifik, dan persentase kontribusi 8 anggota tim (total 100%) | [`docs/Lembar_Kontribusi_Kelompok4.pdf`](docs/Lembar_Kontribusi_Kelompok4.pdf) • [`.docx`](docs/Lembar_Kontribusi_Kelompok4.docx) |
+| **7. Folder Pengumpulan Siap Kumpul** | Satu folder terpadu berisi seluruh berkas wajib UAS (`01`–`05`) siap zip/unggah | [`PENGUMPULAN_UAS_KELOMPOK_4/`](PENGUMPULAN_UAS_KELOMPOK_4/) |
 
 ---
 
@@ -184,6 +185,7 @@ tugas-akhir-pemodelan-simulasi-kel4/
     ├── Paper_IEEE_Kelompok4_Simulasi_Antrean_Loket.docx
     ├── Lembar_Kontribusi_Kelompok4.pdf
     └── Lembar_Kontribusi_Kelompok4.docx
+└── PENGUMPULAN_UAS_KELOMPOK_4/                # Bundel 1 folder siap kumpul (berkas 01 - 05)
 ```
 
 ---
